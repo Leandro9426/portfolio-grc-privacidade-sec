@@ -29,7 +29,7 @@ O processo abrange a realização de consultas médicas remotas e o registro de 
 | :--- | :--- | :--- | :--- | :--- |
 | **RIPD-R01** | Acesso indevido a prontuários por usuários sem vínculo assistencial com o paciente | Exposição de dados sensíveis de saúde, constrangimento e discriminação | Média | RBAC estrito por vínculo de atendimento, MFA obrigatório e logs de acesso |
 | **RIPD-R02** | Interceptação ou vazamento durante transmissão/armazenamento de dados de consulta | Vazamento de informações médicas e financeiras associadas | Média | TLS em trânsito, criptografia em repouso (AES-256) e cláusulas de confidencialidade/DPA |
-| **RIPD-R03** | *Exclusão ou perda de indisponibilidade de registros clínicos* | *Preencher impacto ao paciente/atendimento* | *Alta* | *Backups criptografados, testes de restauração e retenção legal* |
+| **RIPD-R03** | *Exclusão ou perda de indisponibilidade de registros clínicos* | *Impacto ao paciente/atendimento* | *Alta* | *Backups criptografados, testes de restauração e retenção legal* |
 | **RIPD-R04** | *Uso indevido de dados clínicos em ambientes de teste/BI sem proteção* | impacto ao titular* | *Alta* | *Proibição de dado sensível em homologação e anonimização/mascaramento* |
 
 ---
