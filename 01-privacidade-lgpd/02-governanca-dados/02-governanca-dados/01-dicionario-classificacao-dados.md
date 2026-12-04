@@ -22,9 +22,9 @@
 | **PostgreSQL** | `payments` | `card_token` | String (Token) | Confidencial | Dado financeiro / transacional | Tokenização via gateway; segregação de ambiente financeiro; RBAC |
 | **MongoDB** | `medical_records` | `clinical_notes` | Texto / JSON | Restrito / Crítico | **Sim** (dado sensível de saúde — Art. 5º, II) | Acesso restrito por vínculo assistencial; MFA; criptografia; logs imutáveis |
 | **MongoDB** | `medical_records` | `prescription_items` | Array / Objeto | Restrito / Crítico | **Sim** (dado sensível de saúde — Art. 5º, II) | Mesmo controle do prontuário; retenção conforme regra clínica/sanitária |
-| **Data Warehouse** | `dw_analytics.fct_consultas` | `patient_pseudo_id` | String / UUID | *[Preencher: ex. Confidencial]* | *[Preencher: Dado pseudonimizado / atenção à reidentificação]* | *[Preencher: ex. Chave de pseudonimização separada; acesso restrito a analistas autorizados]* |
-| **Data Warehouse** | `dw_analytics.fct_consultas` | `diagnosis_code` | String (CID) | *[Preencher: ex. Restrito / Crítico]* | *[Preencher: Sim — dado sensível de saúde quando vinculado a titular]* | *[Preencher: ex. Agregação mínima para evitar reidentificação; views controladas]* |
-| **PostgreSQL / RH** | `hr_employees` | `biometric_template` | Binário / Hash | *[Preencher: ex. Restrito / Crítico]* | *[Preencher: Sim — dado biométrico sensível (Art. 5º, II)]* | *[Preencher: ex. Restrito a controle de acesso/RH; não replicar para ambientes de teste/BI]* |
+| **Data Warehouse** | `dw_analytics.fct_consultas` | `patient_pseudo_id` | String / UUID | *Confidencial* | *Dado pseudonimizado / atenção à reidentificação* | *Chave de pseudonimização separada; acesso restrito a analistas autorizados* |
+| **Data Warehouse** | `dw_analytics.fct_consultas` | `diagnosis_code` | String (CID) | *Restrito / Crítico* | *Sim — dado sensível de saúde quando vinculado a titular* | *Agregação mínima para evitar reidentificação; views controladas* |
+| **PostgreSQL / RH** | `hr_employees` | `biometric_template` | Binário / Hash | *Restrito / Crítico* | *Sim — dado biométrico sensível (Art. 5º, II)* | *Restrito a controle de acesso/RH; não replicar para ambientes de teste/BI* |
 
 ---
 
