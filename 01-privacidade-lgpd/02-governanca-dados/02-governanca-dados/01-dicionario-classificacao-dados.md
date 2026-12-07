@@ -29,6 +29,6 @@
 ---
 
 ## 3. Regras de Governança e Ciclo de Vida
-* **Ambientes não produtivos (DEV / QA / Homologação):** *Preencher: ex. Proibido usar dados reais de pacientes ou dados sensíveis; utilizar dados anonimizados ou massa sintética*
+* **Ambientes não produtivos (DEV / QA / Homologação):*Proibido usar dados reais de pacientes ou dados sensíveis; utilizar dados anonimizados ou massa sintética*
 * **Compartilhamento com BI e Analytics:** *Priorizar dados agregados ou anonimizados; quando houver pseudonimização ou dado sensível, aplicar controle de acesso e revisão de finalidade*
 * **Retenção e Descarte:** *Respeitar prazos legais/regulatórios e o ROPA; executar descarte seguro ou anonimização ao fim do ciclo*
